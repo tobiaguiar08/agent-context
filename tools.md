@@ -20,3 +20,18 @@
 
 Use `pdftotext`, not a generic file-read tool. Read the PDF directly
 only when the user asks to analyze images or charts inside it.
+
+## Dependencies that need sudo
+
+Run the install in tmux, where the user can watch it and type the
+password: either a split pane in the current window or a dedicated
+session named `pair`.
+
+- Ask before each privileged action, unless the user just asked for it.
+- Never read, store or send the password. The user types it.
+- If no client is attached to the session, the user cannot see the
+  prompt. Open a terminal on it or ask the user to attach.
+- Read the result from the pane and check the exit status.
+- Close the pane or session when finished, as in "Release what you
+  open" in [working-rules.md](working-rules.md).
+- Without tmux, give the user the command to run.
