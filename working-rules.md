@@ -51,13 +51,22 @@ Pause and ask if:
 - conflicting patterns exist in the codebase;
 - the task requires an architectural or product decision.
 
+## Release what you open
+Whoever opens a resource closes it, as with alloc and free in code. This
+covers tmux panes, windows and sessions, background processes, servers,
+monitors, temporary files and worktrees.
+- Close it as soon as you are done with it, on failure paths too.
+- Close only what you opened. Leave the user's resources alone.
+- If something must stay open, say what and why, and how to close it.
+
 ## Final check
 Before closing, confirm:
 - the request was actually addressed;
 - the change is no larger than necessary;
 - no unrelated code was modified;
 - assumptions were surfaced;
-- anything that could not be verified is reported as unverified.
+- anything that could not be verified is reported as unverified;
+- everything you opened is closed, or reported as left open.
 
 ## Plan-review gate (non-negotiable for real features)
 Before implementing a non-trivial feature, write a complete plan and
