@@ -45,8 +45,14 @@ tree unless the user asks to leave changes uncommitted.
 - Follow the Linux kernel commit message guidelines.
 - No methodology commentary (no "TDD", "tests written first", "all
   failing then passing").
-- No planning or tooling attribution in the body. Trailers such as
-  `Signed-off-by` are fine.
+- No planning or tooling attribution, in the body or as a trailer.
+  No `Co-Authored-By` for AI tools.
+- Every commit carries `Signed-off-by` (`git commit -s`).
+
+## Branch names
+
+- `snake_case`, no prefix such as `feature/` or `fix/`.
+- Short and descriptive of the change, e.g. `fix_build_warning`.
 
 ## Planning
 
