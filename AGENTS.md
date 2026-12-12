@@ -45,6 +45,12 @@ plan-review gate.
 Full text and response style: [working-rules.md](working-rules.md)
 Test style: [testing.md](testing.md)
 
+## Profile and tools
+
+Who the user is, personal modes: [profile.md](profile.md)
+Preferred tools (web fetch, PDFs): [tools.md](tools.md)
+Tool-specific notes, read the one for your agent: [tools/claude.md](tools/claude.md)
+
 ## Project context
 
 At the start of work in a repo, from its root only, look for
