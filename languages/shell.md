@@ -24,7 +24,9 @@ roughly 100 lines. This is the Unix rules of Parsimony and Economy.
   BusyBox and WSL.
 - Use bash only for a stated reason, with `#!/usr/bin/env bash`, and
   write the reason in a comment at the top.
-- zsh is for interactive use, not for scripts others will run.
+- zsh is for interactive use, not for scripts others will run. On the
+  user's machines the interactive shell is zsh: startup config goes in
+  `~/.zshrc`, not `~/.bashrc`.
 
 ## Safety
 
