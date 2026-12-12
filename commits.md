@@ -8,7 +8,7 @@ Commit finished work by default. Do not end a task with a dirty working
 tree unless the user asks to leave changes uncommitted.
 
 - Commit each logical change as it is done, not in one batch at the end.
-- Never push. Pushing, force-pushing and posting stay user actions.
+- Push finished commits by default, under "Pushing" below.
 - Never commit secrets (`.env`, credentials, keys). Stop and tell the
   user instead.
 - Do not commit unrelated changes you did not make. Report them.
@@ -16,6 +16,30 @@ tree unless the user asks to leave changes uncommitted.
   committed; fix it first, or report it as unfinished.
 - On a branch the user is revising for review, follow the rewrite
   rules in the user's own instructions, not this default.
+
+## Pushing
+
+Push to the user's own repos by default, after every finished change,
+unless the user said "never push" or "show me the push command". That
+choice holds for the session, or always when written as `push: never`
+or `push: show` in `.local/AGENTS.local.md`.
+
+Before the push, verify:
+- the remote URL is one of the user's repos and the branch is the one
+  you worked on;
+- the tree is clean and every commit you push passed the repo's
+  checks;
+- `git push --dry-run` names the expected remote, branch and ref
+  range, and `git log <remote>/<branch>..HEAD` lists only your commits
+  (all commits, for a new branch).
+
+After the push, check that `git ls-remote <remote> <branch>` matches
+`git rev-parse HEAD`. Report the remote, branch and pushed range.
+
+Stay user actions: force-push, deleting remote branches or tags,
+pushing to repos the user does not own (see
+[upstream-prs.md](upstream-prs.md)), and posting anywhere. For those,
+hand over the exact command.
 
 ## Rules
 
