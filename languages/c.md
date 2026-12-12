@@ -70,10 +70,21 @@ scripts, startup code.
 
 Rules for critical zones:
 
-- **Generation.** An agent may draft scaffolding around a critical
-  zone, not its core. Generated core code is reviewed line by line by
-  the human, who must be able to explain every line, including what it
-  assumes about hardware and what breaks if that assumption is wrong.
+- **Generated core code needs independent verification.** An agent
+  may write a critical zone. The author never signs off its own work.
+  A separate reviewer agent, given only the code and the hardware
+  facts, attacks it for the assumptions in the four questions: what it
+  assumes about hardware, what breaks if wrong, what is unusual, and
+  whether it is ISR-safe, re-entrant and portable. Its findings are
+  fixed or answered in writing before merge.
+- **State the assumptions.** The change records, in the commit or PR
+  text, what the zone assumes (clocks, priorities, bus, memory
+  ordering, reset state) so a human can understand the intent without
+  reading every line.
+- **Learning mode only: line-by-line human review.** When learning mode
+  is on (see [AGENTS.md](../AGENTS.md)), the human also reviews each
+  line of generated core code and must be able to explain it. In factory
+  mode this step is off and does not block progress.
 - **Exhaustive validation.** Review is not enough. Every critical zone
   ships with stress tests that try to break it:
   - concurrency: many threads and ISRs hammering the shared state, run

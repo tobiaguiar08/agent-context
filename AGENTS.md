@@ -19,6 +19,13 @@ only point here.
 
 Rules, rationale and how to apply each: [unix-philosophy.md](unix-philosophy.md)
 
+## Modes
+
+Default is factory mode: agents work autonomously, and verification is
+automated. Learning mode is on only when the user says so in the
+session, or sets `mode: learning` in `.local/AGENTS.local.md`. It adds
+human review steps where a file says so, and teaching over doing.
+
 ## Languages
 
 - C (embedded, systems): [languages/c.md](languages/c.md)
