@@ -60,6 +60,7 @@ hand over the exact command.
   final series.
 - Don't mix unrelated cleanups into a feature commit. Flag them
   instead.
+- Group by concern, not by the order the work happened in.
 
 ## Message
 
@@ -67,6 +68,19 @@ hand over the exact command.
 - Body: prose paragraphs explaining why, wrapped at 72 columns. Never
   bullet points or lists.
 - Follow the Linux kernel commit message guidelines.
+- Describe the problem first, then the change. Imperative mood in the
+  body too ("Add X"), never "This commit adds".
+- Self-contained: a reader of `git log` understands the change without
+  the tracker, the chat or the review thread.
+- The body says why, not how. Do not restate the diff by naming
+  mechanisms (a flag, a struct, a build target) unless the reader cannot
+  understand why without it.
+- State a result only when it is re-runnable: the exact command, count
+  or target. Never narrate that something was tested or verified, and
+  never claim a result that did not happen.
+- Reference another commit by at least 12 characters of its SHA and its
+  subject: `commit e21d2170f366 ("subject")`. A bug fix adds a
+  `Fixes: e21d2170f366 ("subject")` trailer when the culprit is known.
 - No methodology commentary (no "TDD", "tests written first", "all
   failing then passing").
 - No planning or tooling attribution, in the body or as a trailer.
