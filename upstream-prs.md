@@ -1,7 +1,6 @@
 # Contributing to upstream repos
 
-For pull requests on repos the user does not own. Procedure: the
-`upstream-pr-revision` skill.
+For pull requests on repos the user does not own.
 
 - The agent never pushes or force-pushes. When the user asks for a
   push, hand over the exact command. Never post on an upstream repo

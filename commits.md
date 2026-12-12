@@ -48,8 +48,6 @@ tree unless the user asks to leave changes uncommitted.
 - No planning or tooling attribution in the body. Trailers such as
   `Signed-off-by` are fine.
 
-Message details live in the generate-commit-message skill.
-
 ## Planning
 
 Before coding, sketch the commit series: one line per commit, in

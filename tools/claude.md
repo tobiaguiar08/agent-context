@@ -25,10 +25,3 @@ Pick the cheapest model that can do the subtask well:
 If a subagent realizes it needs a higher tier than itself, return to
 the parent. The parent owns the final output and cross-spawn
 synthesis. User instructions override.
-
-## Dedicated tools
-
-The orchestration logic lives in the linked files, not here.
-
-- **youtube-connector**: transcript of a public YouTube video as plain
-  text. See `~/.claude/skills/youtube-connector/SKILL.md`.
