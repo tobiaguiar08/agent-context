@@ -14,6 +14,7 @@ specific files (`CLAUDE.md` and similar) only point here.
 | `measurement.md` | Vetting a measured number before trusting it |
 | `shared-state.md` | Concurrent writers, idempotency, partial failure |
 | `when-to-stop-designing.md` | Seven signals for ending design work |
+| `coding-principles.md` | Language-agnostic code judgment, critical zones |
 | `working-rules.md`, `testing.md` | How to approach tasks, test style, plan-review gate |
 | `commits.md`, `upstream-prs.md` | Commit structure and messages, PRs on repos you do not own |
 | `project-context.md` | Per-project instructions and `.local/` overrides |

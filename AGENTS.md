@@ -34,6 +34,9 @@ human review steps where a file says so, and teaching over doing.
 
 ## Languages
 
+Language-agnostic code judgment, read before any language file:
+[coding-principles.md](coding-principles.md)
+
 - C (embedded, systems): [languages/c.md](languages/c.md)
 - Python (tooling, glue, prototypes): [languages/python.md](languages/python.md)
 - Shell (POSIX sh scripts): [languages/shell.md](languages/shell.md)
