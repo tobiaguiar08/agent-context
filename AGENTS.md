@@ -66,4 +66,4 @@ Split work into small, independent, logical commits. Every commit
 builds, passes tests, and leaves the tree bisectable. Commit by
 default and leave the tree clean, unless the user asks otherwise.
 
-Rules: [commits.md](commits.md)
+Rules: [commits.md](commits.md). Repos you do not own: [upstream-prs.md](upstream-prs.md)

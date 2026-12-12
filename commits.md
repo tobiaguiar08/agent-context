@@ -40,8 +40,13 @@ tree unless the user asks to leave changes uncommitted.
 ## Message
 
 - Subject: `area: imperative summary`, at most 72 characters.
-- Body: prose explaining why, wrapped at 72 columns. Not a list.
-- No planning or tooling metadata in the message.
+- Body: prose paragraphs explaining why, wrapped at 72 columns. Never
+  bullet points or lists.
+- Follow the Linux kernel commit message guidelines.
+- No methodology commentary (no "TDD", "tests written first", "all
+  failing then passing").
+- No planning or tooling attribution in the body. Trailers such as
+  `Signed-off-by` are fine.
 
 Message details live in the generate-commit-message skill.
 
