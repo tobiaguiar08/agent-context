@@ -30,7 +30,10 @@ roughly 100 lines. This is the Unix rules of Parsimony and Economy.
 
 - Start with `set -eu`. Know that `set -e` has gaps (conditions,
   pipelines, `&&` lists); do not rely on it alone for error handling.
-  `pipefail` is not portable to older POSIX shells; in bash use it.
+- `set -o pipefail` was added to POSIX only in POSIX.1-2024 (it came
+  from ksh93). Older shells reject it, and some old `/bin/sh` still
+  do. In portable scripts guard it:
+  `(set -o pipefail 2>/dev/null) && set -o pipefail`.
 - Quote every expansion: `"$var"`, `"$@"`. Unquoted is a bug unless
   word splitting is deliberate and commented.
 - Tests: `[ ]`, not `[[ ]]`. Be explicit: `[ -n "$x" ]`,
