@@ -14,6 +14,11 @@ only point here.
 
 Detail and how to apply them: [unix-philosophy.md](unix-philosophy.md)
 
+## Scope
+
+Stop designing when the next change serves you, not the user, or the
+problem is unproven. Seven stop signals: [when-to-stop-designing.md](when-to-stop-designing.md)
+
 ## Changes
 
 Split work into small, independent, logical commits. Every commit
