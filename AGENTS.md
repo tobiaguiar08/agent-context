@@ -23,6 +23,9 @@ Rules, rationale and how to apply each: [unix-philosophy.md](unix-philosophy.md)
 
 - C (embedded, systems): [languages/c.md](languages/c.md)
 - Python (tooling, glue, prototypes): [languages/python.md](languages/python.md)
+- Shell (POSIX sh scripts): [languages/shell.md](languages/shell.md)
+- HTML/CSS (design pages): [languages/html.md](languages/html.md)
+- Diagrams and front-end graphics: [languages/graphics.md](languages/graphics.md)
 
 ## Scope
 
