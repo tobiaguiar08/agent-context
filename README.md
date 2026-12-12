@@ -11,6 +11,7 @@ specific files (`CLAUDE.md` and similar) only point here.
 |---|---|
 | `AGENTS.md` | Entry point: principles in brief, pointers to everything else |
 | `unix-philosophy.md` | Unix rules and how to apply them |
+| `measurement.md` | Vetting a measured number before trusting it |
 | `when-to-stop-designing.md` | Seven signals for ending design work |
 | `working-rules.md`, `testing.md` | How to approach tasks, test style, plan-review gate |
 | `commits.md`, `upstream-prs.md` | Commit structure and messages, PRs on repos you do not own |
