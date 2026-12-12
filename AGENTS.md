@@ -25,6 +25,7 @@ Rules, rationale and how to apply each: [unix-philosophy.md](unix-philosophy.md)
 - Python (tooling, glue, prototypes): [languages/python.md](languages/python.md)
 - Shell (POSIX sh scripts): [languages/shell.md](languages/shell.md)
 - HTML/CSS (design pages): [languages/html.md](languages/html.md)
+- TypeScript (strict, front-end tooling): [languages/typescript.md](languages/typescript.md)
 - Diagrams and front-end graphics: [languages/graphics.md](languages/graphics.md)
 
 ## Scope

@@ -31,8 +31,8 @@ enough to need one.
   coordinates twice. (Unix: representation, generation.)
 - **Pin and vendor** any library: fixed version, file copied into the
   repo or inlined. No CDN link that can change or vanish.
-- JavaScript over about 200 lines: use TypeScript in strict mode. Avoid
-  `any`; validate external data at runtime.
+- JavaScript over about 200 lines: use strict TypeScript, per
+  [typescript.md](typescript.md).
 - Style through CSS classes and variables, not per-element attributes.
   One stylesheet change restyles every diagram.
 - Rendering code is a mechanism; palette, sizes and labels are policy.
