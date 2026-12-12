@@ -80,6 +80,18 @@ REJECT, revise the plan and run the reviewer again.
 The reviewer also reads `.local/plans/scoreboard.md` and verifies the
 plan adds no new CRITICAL or MAJOR issue and worsens no open one.
 
+Every review, of a plan or of code, uses one scale and ends with one
+verdict line:
+- CRITICAL: wrong result, data loss, security or safety hole. Blocks.
+- MAJOR: a rule violation or a defect a user will hit. Blocks.
+- MINOR: worth fixing, does not block.
+- `Verdict: APPROVE` when no CRITICAL or MAJOR finding is open,
+  `APPROVE WITH CHANGES` when only fixes the reviewer has specified
+  remain, `REJECT` when the approach itself must change.
+
+After three rounds without APPROVE, stop and bring the open findings to
+the user.
+
 The gate does not apply to small tasks (config, notes, one-offs) or to
 throwaway prototypes made to learn something. It applies once work is
 meant to be committed and relied on.
