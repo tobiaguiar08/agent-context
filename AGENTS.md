@@ -35,6 +35,16 @@ human review steps where a file says so, and teaching over doing.
 - TypeScript (strict, front-end tooling): [languages/typescript.md](languages/typescript.md)
 - Diagrams and front-end graphics: [languages/graphics.md](languages/graphics.md)
 
+## Working rules
+
+Think first and state assumptions. Smallest solution. Stay in scope.
+Surgical diffs. Verify every result. Ask when ambiguity or a design
+decision affects the work. Non-trivial features go through the
+plan-review gate.
+
+Full text and response style: [working-rules.md](working-rules.md)
+Test style: [testing.md](testing.md)
+
 ## Project context
 
 At the start of work in a repo, from its root only, look for
