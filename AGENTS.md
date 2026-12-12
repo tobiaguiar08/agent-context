@@ -22,6 +22,9 @@ Rules, rationale and how to apply each: [unix-philosophy.md](unix-philosophy.md)
 Before trusting or reporting a measured number (latency, throughput,
 speedup, high-water mark): [measurement.md](measurement.md)
 
+Concurrent writers, crashes, retries, power loss mid-write:
+[shared-state.md](shared-state.md)
+
 ## Modes
 
 Default is factory mode: agents work autonomously, and verification is
