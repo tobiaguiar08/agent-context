@@ -3,16 +3,21 @@
 Agent-agnostic engineering context. Tool-specific files (CLAUDE.md etc.)
 only point here.
 
-## Principles
+## Principles (Unix)
 
-1. Do one thing well. New job: build afresh, don't bolt on features.
-2. Write programs that work together. Plain, clean output; no
-   interactive input required.
-3. Prototype early. Throw away the clumsy parts and rebuild.
-4. Build tools. Prefer a tool over manual toil, even if the tool is
-   later discarded.
+- Modularity: simple parts, clean interfaces. One job per unit.
+- Clarity over cleverness. Simplicity first; add complexity only where
+  you must.
+- Composition: text streams, stdin/stdout, exit codes.
+- Separation: policy apart from mechanism.
+- Representation: fold knowledge into data, keep logic dumb.
+- Silence when fine; fail noisily and early when not.
+- Transparency: build in inspection. Least surprise: follow
+  conventions.
+- Prototype first. Measure before optimising. Delete freely.
+- Generate repetitive code from one source. Version your formats.
 
-Detail and how to apply them: [unix-philosophy.md](unix-philosophy.md)
+Rules, rationale and how to apply each: [unix-philosophy.md](unix-philosophy.md)
 
 ## Scope
 
