@@ -2,6 +2,21 @@
 
 Modeled on the Zephyr contribution guidelines.
 
+## Default: commit, leave the tree clean
+
+Commit finished work by default. Do not end a task with a dirty working
+tree unless the user asks to leave changes uncommitted.
+
+- Commit each logical change as it is done, not in one batch at the end.
+- Never push. Pushing, force-pushing and posting stay user actions.
+- Never commit secrets (`.env`, credentials, keys). Stop and tell the
+  user instead.
+- Do not commit unrelated changes you did not make. Report them.
+- Work in progress that cannot yet build or pass tests is not
+  committed; fix it first, or report it as unfinished.
+- On a branch the user is revising for review, follow the rewrite
+  rules in the user's own instructions, not this default.
+
 ## Rules
 
 - One logical change per commit. If it can be described as two

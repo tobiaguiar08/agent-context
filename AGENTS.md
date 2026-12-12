@@ -53,6 +53,7 @@ problem is unproven. Seven stop signals: [when-to-stop-designing.md](when-to-sto
 ## Changes
 
 Split work into small, independent, logical commits. Every commit
-builds, passes tests, and leaves the tree bisectable.
+builds, passes tests, and leaves the tree bisectable. Commit by
+default and leave the tree clean, unless the user asks otherwise.
 
 Rules: [commits.md](commits.md)
