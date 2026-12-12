@@ -19,6 +19,11 @@ only point here.
 
 Rules, rationale and how to apply each: [unix-philosophy.md](unix-philosophy.md)
 
+## Languages
+
+- C (embedded, systems): [languages/c.md](languages/c.md)
+- Python (tooling, glue, prototypes): [languages/python.md](languages/python.md)
+
 ## Scope
 
 Stop designing when the next change serves you, not the user, or the
