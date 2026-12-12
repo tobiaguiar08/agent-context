@@ -64,10 +64,38 @@ plus static analysis; treat warnings as defects.
 
 ## Concurrency, ISRs and timing
 
-Highest-stakes judgment. Code here is **no-tool-zone for generation**:
-ISR handlers, synchronisation primitives, memory-mapped register access,
-linker scripts and startup code are written or reviewed line by line by
-the human. An agent may draft scaffolding around them, not the core.
+Highest-stakes judgment. These are **critical zones**: ISR handlers,
+synchronisation primitives, memory-mapped register access, linker
+scripts, startup code.
+
+Rules for critical zones:
+
+- **Generation.** An agent may draft scaffolding around a critical
+  zone, not its core. Generated core code is reviewed line by line by
+  the human, who must be able to explain every line, including what it
+  assumes about hardware and what breaks if that assumption is wrong.
+- **Exhaustive validation.** Review is not enough. Every critical zone
+  ships with stress tests that try to break it:
+  - concurrency: many threads and ISRs hammering the shared state, run
+    long, under varied priorities and timing, with injected delays at
+    the critical points (between check and use, inside lock windows);
+  - boundaries: min, max, zero, off-by-one, wraparound (counters,
+    ring-buffer indices, tick overflow), full and empty queues;
+  - fault paths: allocation or peripheral failure, timeouts, spurious
+    and nested interrupts, interrupts at the worst instruction;
+  - resource limits: stack high-water mark under worst-case nesting,
+    queue depth under burst load;
+  - registers and startup: read-back checks, reset-state assertions,
+    every documented mode and clock configuration;
+  - tooling: sanitizers (ASan, UBSan, TSan) on host builds, static
+    analysis, and fuzzing for anything that parses input.
+- State what each test would show if the assumption were wrong. A test
+  that cannot fail proves nothing.
+- Passing once is not evidence. Run until the failure rate is bounded
+  by a stated argument, and record the run length and the target.
+- Where the host cannot exercise the hardware, say so and name the
+  on-target test that covers the gap. Untested critical code is marked
+  unverified.
 
 - Document for every function: reentrant, thread-safe, ISR-safe. If
   not, say what protects it.
@@ -90,4 +118,4 @@ the human. An agent may draft scaffolding around them, not the core.
 
 Compile with warnings as errors. Run static analysis. Test on target or
 emulator, not only on the host. A claim of "ISR-safe" needs a stated
-reason, not an assumption.
+reason and a stress test, not an assumption.
