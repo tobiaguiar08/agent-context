@@ -89,6 +89,24 @@ verdict line:
   `APPROVE WITH CHANGES` when only fixes the reviewer has specified
   remain, `REJECT` when the approach itself must change.
 
+Code reviews also apply a refactor trigger to what the change makes
+worse. Flag it as MINOR, a prompt to refactor, never a block:
+- a function whose cyclomatic complexity (McCabe) goes above the
+  threshold, or grows while already above it;
+- a new dependency cycle between files or modules.
+Do not flag code the change does not touch. The threshold is the
+project's own, else 15, the lizard default (`lizard -w -C15` warns
+above it; it reads C, Python and TypeScript). Compare changed
+functions before and after. No tool here finds dependency cycles yet:
+check the includes or imports the change adds.
+
+The trigger is the user's convention, not the project's, and a shared
+repo (team, employer, upstream) may not accept it. Do not guess
+whether a repo is private or shared. Before the first review in a
+session, ask the user whether to apply the trigger, unless
+`.local/AGENTS.local.md` sets `refactor-trigger: on` or
+`refactor-trigger: off`.
+
 After three rounds without APPROVE, stop and bring the open findings to
 the user.
 
