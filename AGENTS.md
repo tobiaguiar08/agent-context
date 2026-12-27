@@ -60,6 +60,14 @@ Who the user is, personal modes: [profile.md](profile.md)
 Preferred tools (web fetch, PDFs): [tools.md](tools.md)
 Tool-specific notes, read the one for your agent: [tools/claude.md](tools/claude.md)
 
+## Memory
+
+At the start of a task, read `~/agent-memory/MEMORY.md`, the index of
+facts from earlier sessions. Open a topic file only when its line bears
+on the task. When the user corrects you or decides something, save it
+with the `remember` skill. If the folder is missing, tell the user and
+continue. Never create it.
+
 ## Project context
 
 At the start of work in a repo, from its root only, look for
