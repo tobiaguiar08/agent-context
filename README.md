@@ -28,18 +28,20 @@ Requires a POSIX `sh`, `awk` and `mktemp`: Linux, macOS, WSL or Git
 Bash. Clone anywhere, then run the script from the clone:
 
 ```sh
-git clone <repo-url> ~/agent-context
+git clone https://github.com/tobiaguiar08/agent-context ~/agent-context
 cd ~/agent-context
 ./install.sh
 ```
 
 It adds one marked block to each agent's global instruction file, but
-only if that agent's config directory already exists. Existing content
-in the file is kept.
+only if that agent's config directory already exists. The exception is
+`~/.agents`, which is created when `~/.claude` or `~/.cline` exists.
+Existing content in the file is kept.
 
 | Agent | File | Block content |
 |---|---|---|
-| Claude Code | `~/.claude/CLAUDE.md` | `@<clone>/AGENTS.md` import |
+| Shared (Cline) | `~/.agents/AGENTS.md` | request to read `@<clone>/AGENTS.md` |
+| Claude Code | `~/.claude/CLAUDE.md` | `@~/.agents/AGENTS.md` import |
 | Gemini CLI | `~/.gemini/GEMINI.md` | `@<clone>/AGENTS.md` import |
 | Codex | `~/.codex/AGENTS.md` | instruction to read `<clone>/AGENTS.md` |
 | OpenCode | `~/.config/opencode/AGENTS.md` | instruction to read `<clone>/AGENTS.md` |
