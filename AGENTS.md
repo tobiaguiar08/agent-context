@@ -60,6 +60,11 @@ Who the user is, personal modes: [profile.md](profile.md)
 Preferred tools (web fetch, PDFs): [tools.md](tools.md)
 Tool-specific notes, read the one for your agent: [tools/claude.md](tools/claude.md)
 
+## Command-line tools
+
+Before you write, wrap or adopt a CLI or a script an agent will call,
+read [cli-design.md](cli-design.md) (AXI principles, https://axi.md).
+
 ## Memory
 
 One memory is shared by all agents and machines. At the start of a task,

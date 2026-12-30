@@ -13,6 +13,7 @@ specific files (`CLAUDE.md` and similar) only point here.
 | `unix-philosophy.md` | Unix rules and how to apply them |
 | `measurement.md` | Vetting a measured number before trusting it |
 | `shared-state.md` | Concurrent writers, idempotency, partial failure |
+| `cli-design.md` | AXI principles for CLIs that agents build or use |
 | `when-to-stop-designing.md` | Seven signals for ending design work |
 | `coding-principles.md` | Language-agnostic code judgment, critical zones |
 | `working-rules.md`, `testing.md` | How to approach tasks, test style, plan-review gate |

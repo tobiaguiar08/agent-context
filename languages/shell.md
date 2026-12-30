@@ -53,6 +53,9 @@ roughly 100 lines. This is the Unix rules of Parsimony and Economy.
 
 ## Interface (Unix rules applied)
 
+For scripts that agents call, read [cli-design.md](../cli-design.md)
+first: it overrides some of these rules.
+
 - Results on stdout, diagnostics on stderr, meaningful exit codes.
 - Silent on success. Opt-in `-v`.
 - Accept arguments or stdin. No prompts unless attached to a terminal
