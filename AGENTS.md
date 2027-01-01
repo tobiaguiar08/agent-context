@@ -68,9 +68,11 @@ read [cli-design.md](cli-design.md) (AXI principles, https://axi.md).
 ## Memory
 
 One memory is shared by all agents and machines. At the start of a task,
-run `agent-memory sync`, then read `~/agent-memory/MEMORY.md`, the index
-of facts from earlier sessions. Open a topic file only when its line
-bears on the task. If the sync fails, say so and use the local copy.
+look for a line that starts with `agent-memory brief:` in your context.
+If it is there, the memory was synchronised and the index of facts from
+earlier sessions follows it. If not, run `agent-memory brief` yourself.
+Open a topic file only when its line bears on the task. A `WARNING` line
+means the sync failed: say so and use the local copy.
 
 When the user corrects you or decides something, save it with the
 `remember` skill, also if your tool has a memory of its own. If the
