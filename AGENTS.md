@@ -65,6 +65,13 @@ Tool-specific notes, read the one for your agent: [tools/claude.md](tools/claude
 Before you write, wrap or adopt a CLI or a script an agent will call,
 read [cli-design.md](cli-design.md) (AXI principles, https://axi.md).
 
+## Desktop, editor and terminal
+
+Before you look at or change the user's windows, nvim or tmux panes, or
+run anything that can take the keyboard focus, read
+[desktop.md](desktop.md). It names the commands (`hypr-axi`, `nvim-axi`,
+`open-page`). Never take the focus while the user types.
+
 ## Memory
 
 One memory is shared by all agents and machines. At the start of a task,
