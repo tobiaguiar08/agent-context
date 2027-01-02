@@ -74,3 +74,18 @@ Keys that the user types would land in the wrong window.
 	sleep 2 # the window appears before the next program may ask
 ) 8>"$XDG_RUNTIME_DIR/focus.lock"
 ```
+
+## tmux panes
+
+- Open panes, windows and sessions with `-d`, such as `tmux split-window
+  -d`. Without it the new pane takes the keys that the user is typing.
+- Do not select another pane, window or session in the user's client.
+- Send keys only to panes you opened, unless the user asks for it.
+- Split the way Hyprland's dwindle layout does: along the pane's longer
+  side in pixels. A pane counts as wide when its columns are more than
+  twice its rows. A tall pane, the usual case because the chat often
+  sits in a split already, gets the new pane below: `-v`. Vim calls this
+  a horizontal split; tmux names it the other way round. Only a wide
+  pane gets `-h`.
+- Watch the pane yourself. Never ask the user to report that it
+  finished.

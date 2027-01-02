@@ -27,16 +27,12 @@ Run the install in tmux, where the user can watch it and type the
 password: either a split pane in the current window or a dedicated
 session named `pair`.
 
-- Split the way Hyprland's dwindle layout does: along the pane's longer
-  side in pixels. A pane counts as wide when its columns are more than
-  twice its rows. A tall pane, the usual case because the chat often
-  sits in a split already, gets the new pane below:
-  `tmux split-window -v`. Vim calls this a horizontal split; tmux names
-  it the other way round. Only a wide pane gets `-h`.
+- Open and split it as in "tmux panes" in [desktop.md](desktop.md).
 - Ask before each privileged action, unless the user just asked for it.
 - Never read, store or send the password. The user types it.
 - If no client is attached to the session, the user cannot see the
-  prompt. Open a terminal on it or ask the user to attach.
+  prompt. Ask the user to attach, or open a terminal on it under the
+  focus rule in [desktop.md](desktop.md).
 - Read the result from the pane and check the exit status.
 - Close the pane or session when finished, as in "Release what you
   open" in [working-rules.md](working-rules.md).
